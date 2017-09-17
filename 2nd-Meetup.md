@@ -1,6 +1,5 @@
-Waktu : 17 Oktober 2017
-
-Templat : Dikpora NTB (masih didiskusikan)
+- Waktu : 17 Oktober 2017
+- Tempat : Dikpora NTB (masih didiskusikan)
 
 ## Tanggung jawab : 
 
