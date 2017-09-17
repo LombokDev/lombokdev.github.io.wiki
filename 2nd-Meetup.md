@@ -1,4 +1,5 @@
 Waktu : 17 Oktober 2017
+
 Templat : Dikpora NTB (masih didiskusikan)
 
 ## Tanggung jawab : 
@@ -11,3 +12,5 @@ Templat : Dikpora NTB (masih didiskusikan)
 
 
 ## Pembicara & moderator : 
+
+Mohon langsung menyunting berkas index.html di https://github.com/LombokDevMeetup/lombokdevmeetup.github.io
